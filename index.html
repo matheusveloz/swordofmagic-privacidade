@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade | Sword of Magic</title>
+<meta name="description" content="Política de privacidade do jogo Sword of Magic (com.swordofmagic.game): quais dados o jogo coleta, para quê, com quem compartilha e como pedir a exclusão.">
+<style>
+  :root { color-scheme: light dark; --fundo: #ffffff; --texto: #1c1f26; --fraco: #5a6270; --linha: #d9dde5; --destaque: #8a4b00; --caixa: #f5f6f8; }
+  @media (prefers-color-scheme: dark) { :root { --fundo: #0e1320; --texto: #e8e6df; --fraco: #a3abba; --linha: #2a3244; --destaque: #f0c24a; --caixa: #161d2e; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fundo); color: var(--texto); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  main { max-width: 46rem; margin: 0 auto; padding: 1.5rem 1.1rem 4rem; }
+  h1 { font-size: 1.75rem; line-height: 1.2; margin: 1rem 0 0.4rem; }
+  h2 { font-size: 1.25rem; line-height: 1.3; margin: 2.2rem 0 0.6rem; padding-top: 1rem; border-top: 1px solid var(--linha); }
+  h3 { font-size: 1.05rem; margin: 1.4rem 0 0.3rem; }
+  p, li { margin: 0.5rem 0; }
+  ul { padding-left: 1.2rem; }
+  a { color: var(--destaque); }
+  .meta { color: var(--fraco); font-size: 0.95rem; }
+  .caixa { background: var(--caixa); border: 1px solid var(--linha); border-radius: 8px; padding: 0.8rem 1rem; margin: 1rem 0; }
+  table { width: 100%; border-collapse: collapse; margin: 0.8rem 0; font-size: 0.95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 0.55rem 0.5rem; border-bottom: 1px solid var(--linha); }
+  th { color: var(--fraco); font-weight: 600; }
+  .rolagem { overflow-x: auto; }
+  code { font-size: 0.92em; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Política de Privacidade do Sword of Magic</h1>
+  <p class="meta">Jogo: Sword of Magic (pacote Android <code>com.swordofmagic.game</code>)<br>
+  Desenvolvedor e controlador dos dados: Madxz<br>
+  Contato para privacidade: CONTATO_EMAIL<br>
+  Última atualização: 19 de dezembro de 2026</p>
+
+  <div class="caixa">
+    <p><strong>Em resumo</strong></p>
+    <ul>
+      <li>Sword of Magic é um jogo online: para jogar é preciso criar uma conta com e-mail e senha.</li>
+      <li>O jogo não tem anúncios e não usa nenhum SDK de publicidade, de análise ou de rastreamento de terceiros.</li>
+      <li>O jogo não acessa localização, câmera, contatos, fotos, arquivos nem o identificador de publicidade do aparelho.</li>
+      <li>O microfone só é usado se você ligar o chat de voz.</li>
+      <li>Não vendemos dados e não os usamos para publicidade.</li>
+    </ul>
+  </div>
+
+  <h2>1. Quais dados coletamos e para quê</h2>
+  <p>Tudo o que está nesta seção vai para os servidores do próprio jogo. Nenhum destes dados é coletado por SDK de terceiros.</p>
+  <div class="rolagem">
+  <table>
+    <tr><th>Dado</th><th>O que é</th><th>Para quê</th></tr>
+    <tr><td>Conta</td><td>E-mail, senha, data de criação e data do último acesso. A senha é guardada só como resumo criptográfico (Argon2id): ninguém consegue lê-la.</td><td>Criar a conta e fazer o login.</td></tr>
+    <tr><td>Dados do jogo</td><td>Nome e aparência do personagem, progresso, itens, saldo de Moedas Místicas, amigos e ignorados, grupo, Tabernáculo (guilda), correio do jogo, trocas e mercado.</td><td>Fazer o jogo funcionar e guardar o seu progresso.</td></tr>
+    <tr><td>Mensagens de chat</td><td>O que você escreve nos canais Global, Área, Comércio, Privado, Grupo e Tabernáculo passa pelo servidor para chegar aos outros jogadores e não fica guardado. Exceção: mensagens dos canais públicos que contêm palavras de problema (como "bug" ou "travou") e o texto enviado com o comando <code>/bug</code> ficam guardados por até 30 dias, com o nome do personagem e a área do jogo. Conversas privadas nunca são guardadas.</td><td>Entregar as mensagens e encontrar e corrigir falhas do jogo.</td></tr>
+    <tr><td>Voz</td><td>Se você ligar a fala, o áudio do microfone é transmitido ao vivo para os membros do seu grupo ou do seu Tabernáculo. O servidor só repassa o áudio: não grava e não escuta.</td><td>Chat de voz entre jogadores.</td></tr>
+    <tr><td>Identificador do aparelho e endereço IP</td><td>Um código gerado a partir do identificador do aparelho (SHA-256 com sal; o identificador original não sai do aparelho) e o endereço IP de cada acesso, guardados junto da conta. O registro de operação do servidor também anota o endereço IP e o e-mail mascarado (as duas primeiras letras e o domínio) quando uma conta é criada ou acessada.</td><td>Segurança, prevenção de fraude e de trapaça, e aplicação de punições.</td></tr>
+    <tr><td>Medições de desempenho</td><td>A cada poucos minutos o jogo envia o modelo do aparelho, a placa de vídeo, a memória, o número de núcleos, o tamanho da tela, a versão do jogo, a área em que você está e números de desempenho (quadros por segundo, travadas, ping). Esse envio não leva conta, e-mail nem nome de personagem.</td><td>Diagnosticar e melhorar o desempenho do jogo.</td></tr>
+    <tr><td>Comportamento no jogo</td><td>Medidas do ritmo de jogo do personagem (por exemplo, repetição de ações), analisadas por uma pessoa quando há suspeita.</td><td>Detectar robôs e trapaça.</td></tr>
+    <tr><td>Compras</td><td>Quando você compra Moedas Místicas por PIX: número do pedido, pacote, valor, situação do pagamento e datas. O pagamento é feito no aplicativo do seu banco. O jogo não pede nem recebe nome, CPF, dados de cartão ou de conta bancária.</td><td>Creditar as moedas compradas e cumprir obrigações legais.</td></tr>
+    <tr><td>Integridade do aplicativo</td><td>O resumo (SHA-256) do certificado que assina o aplicativo. É conferido a cada acesso e não fica guardado.</td><td>Garantir que o jogo instalado é o original.</td></tr>
+  </table>
+  </div>
+
+  <h3>O que fica guardado só no seu aparelho</h3>
+  <ul>
+    <li>O último e-mail usado e as suas preferências (volume, qualidade, atalhos).</li>
+    <li>Se você marcar "Manter conectado": o e-mail e um código de sessão, cifrados com uma chave protegida pelo Android (Keystore). A senha nunca é guardada no aparelho.</li>
+    <li>Os arquivos do jogo baixados nas atualizações.</li>
+  </ul>
+
+  <h3>O que o jogo não coleta</h3>
+  <p>Localização, fotos, vídeos, câmera, contatos, agenda, arquivos do aparelho, identificador de publicidade, histórico de navegação, dados de saúde, nome civil, CPF, telefone e endereço.</p>
+
+  <h2>2. Permissões do Android</h2>
+  <ul>
+    <li><strong>Internet e estado da rede:</strong> o jogo é online.</li>
+    <li><strong>Microfone, ajustes de áudio e Bluetooth:</strong> chat de voz e uso de fones. A permissão do microfone só é pedida na primeira vez que você liga a fala; quem só escuta não recebe o pedido, e dá para jogar sem ela.</li>
+    <li><strong>Serviço em primeiro plano, manter o aparelho acordado e iniciar com o aparelho:</strong> usadas pelos componentes do Google Play que instalam os arquivos do jogo.</li>
+  </ul>
+
+  <h2>3. SDKs e serviços de terceiros</h2>
+  <p>O aplicativo não contém Unity Ads, Unity Analytics ou Unity Gaming Services, AdMob, Firebase, Unity IAP, Facebook SDK, AppsFlyer, Adjust, GameAnalytics nem Google Play Games Services. O jogo é feito com o motor Unity, com os serviços de análise, anúncios, compras e relatório de falhas da Unity desligados.</p>
+  <p>O único componente de terceiros dentro do aplicativo é a biblioteca do Google Play que entrega os arquivos do jogo (Play Asset Delivery, com as bibliotecas básicas do Google Play Services). Ela é operada pelo Google, conforme a <a href="https://policies.google.com/privacy?hl=pt-BR">política de privacidade do Google</a>.</p>
+
+  <h2>4. Com quem compartilhamos</h2>
+  <p>Só com as empresas que prestam serviço para o jogo funcionar, cada uma no seu papel. Não vendemos dados e não os entregamos a anunciantes.</p>
+  <ul>
+    <li><strong>Supabase:</strong> banco de dados em que ficam a conta, os dados do jogo, os registros de acesso e as compras.</li>
+    <li><strong>Vultr:</strong> hospedagem do servidor do jogo.</li>
+    <li><strong>Cloudflare:</strong> proteção e encaminhamento das conexões de login, conta e compra. Recebe o endereço IP e o tráfego dessas conexões.</li>
+    <li><strong>AbacatePay:</strong> processa o pagamento por PIX. Recebe de nós o valor, a descrição do pacote, o número do pedido e o número interno da conta. Não recebe de nós e-mail, nome nem CPF.</li>
+    <li><strong>Google Play:</strong> distribui o aplicativo e os arquivos do jogo.</li>
+    <li><strong>Vercel:</strong> hospeda o site swordofmagic.com. Quando você entra na sua conta pelo site, o e-mail, a senha e o endereço IP passam por ele até o servidor do jogo.</li>
+    <li><strong>Autoridades:</strong> quando a lei ou uma ordem judicial exigir.</li>
+  </ul>
+  <p>Os outros jogadores veem o nome e a aparência do seu personagem, o que você escreve nos canais de chat e, no grupo ou no Tabernáculo, ouvem a sua voz quando a fala está ligada.</p>
+  <p>Esses prestadores podem guardar ou processar dados fora do Brasil. Nesses casos a transferência segue a Lei Geral de Proteção de Dados (Lei nº 13.709/2018).</p>
+
+  <h2>5. Segurança</h2>
+  <ul>
+    <li>O login, a criação de conta, as compras e as medições de desempenho trafegam por conexão criptografada (HTTPS).</li>
+    <li>A senha é guardada só como resumo Argon2id, e a sessão guardada no aparelho é cifrada.</li>
+    <li><strong>O tráfego do mundo do jogo (movimento, chat e voz) não é criptografado.</strong> Quem controla a rede que você usa pode conseguir ler esse tráfego. Não informe senhas, documentos nem outros dados sensíveis pelo chat ou pela voz.</li>
+  </ul>
+
+  <h2>6. Por quanto tempo guardamos</h2>
+  <ul>
+    <li>Conta, dados do jogo, registros de acesso (IP e código do aparelho) e punições: enquanto a conta existir.</li>
+    <li>Mensagens guardadas para correção de falhas: até 30 dias.</li>
+    <li>Registros de falhas e de pedidos recusados pelo servidor: até 14 dias.</li>
+    <li>Medições de desempenho e registro de operação do servidor: ficam num registro rotativo, em que as entradas mais antigas são apagadas automaticamente.</li>
+    <li>Sessão de login: até 30 dias, ou até você sair da conta.</li>
+    <li>Registros de compra: pelo prazo que a legislação fiscal exigir.</li>
+  </ul>
+
+  <h2>7. Bases legais (LGPD)</h2>
+  <ul>
+    <li><strong>Execução do contrato:</strong> conta, dados do jogo, chat e compras.</li>
+    <li><strong>Consentimento:</strong> uso do microfone no chat de voz. Você pode retirar o consentimento desligando a fala ou a permissão do microfone no Android.</li>
+    <li><strong>Legítimo interesse:</strong> segurança, prevenção de fraude e trapaça, e diagnóstico de desempenho.</li>
+    <li><strong>Obrigação legal:</strong> registros de compra.</li>
+  </ul>
+
+  <h2>8. Seus direitos e como pedir a exclusão</h2>
+  <p>Pela LGPD você pode pedir a confirmação de que tratamos os seus dados, o acesso a eles, a correção, a anonimização, o bloqueio ou a eliminação, a portabilidade, a informação sobre com quem compartilhamos, e pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</p>
+  <p>Para exercer qualquer desses direitos, escreva para CONTATO_EMAIL a partir do e-mail da sua conta. Respondemos em até 15 dias.</p>
+  <p>Para apagar a conta e os dados ligados a ela, siga os passos da página <a href="excluir-conta.html">Excluir conta</a>. Hoje o pedido é feito por e-mail: o jogo ainda não tem um botão de exclusão.</p>
+
+  <h2>9. Crianças e adolescentes</h2>
+  <p>Sword of Magic não é direcionado a crianças. O jogo é para maiores de 13 anos, e quem tem de 13 a 17 anos só deve jogar com a autorização dos pais ou do responsável.</p>
+  <p>Não coletamos de propósito dados de menores de 13 anos. Se soubermos que uma conta pertence a um menor de 13 anos, apagamos a conta e os dados dela. Pais e responsáveis podem pedir a exclusão pelo e-mail CONTATO_EMAIL.</p>
+
+  <h2>10. Mudanças nesta política</h2>
+  <p>Podemos atualizar esta política quando o jogo mudar. A data no topo mostra a versão em vigor. Mudanças importantes serão avisadas no jogo ou no site.</p>
+</main>
+</body>
+</html>
